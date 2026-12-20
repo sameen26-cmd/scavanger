@@ -416,7 +416,7 @@ export const CAMPUS_ARCHETYPES: CampusArchetype[] = [
   {
     id: 'sports',
     label: 'Sports Ground & Court',
-    keywords: ['sports', 'ground', 'field', 'stadium', 'cricket', 'football', 'soccer', 'basketball', 'court', 'track', 'tennis', 'badminton', 'volleyball', 'pitch', 'athletic', 'gym', 'gymnasium', 'fitness', 'pool'],
+    keywords: ['sports', 'ground', 'field', 'stadium', 'cricket', 'football', 'soccer', 'basketball', 'court', 'track', 'tennis', 'badminton', 'volleyball', 'pitch', 'athletic', 'gym', 'gymnasium', 'fitness', 'swimming pool'],
     hints: {
       easy: [
         'Head to the main sports ground, track, or court where matches are played.',
@@ -964,7 +964,7 @@ export const CAMPUS_ARCHETYPES: CampusArchetype[] = [
   {
     id: 'lecture',
     label: 'Lecture Hall & Classroom',
-    keywords: ['lecture', 'classroom', 'class', 'room', 'lt', 'block', 'wing', 'building', 'department', 'dept', 'faculty', 'tower'],
+    keywords: ['lecture', 'classroom', 'class', 'room', 'lt', 'block', 'wing', 'building', 'department', 'dept', 'faculty'],
     hints: {
       easy: [
         'Head to the main lecture hall or academic building named in your route.',

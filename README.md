@@ -8,7 +8,7 @@ Designed with a warm parchment-and-ink editorial aesthetic, the app works **100%
 
 - **5-Stop Route Planner** — Enter five distinct campus spots, add optional secret landmarks (e.g., *“beside the red banyan bench”*), reorder stops with one click, or fill quickly using curated campus chips and starter trails.
 - **Customizable Rhyme Craft** — Choose between **AABB couplets**, **ABAB alternating rhymes**, or playful **5-line limericks**, plus difficulty (`Easy`, `Classic`, `Tricky`) and tone (`Witty Freshers`, `Adventurous`, `Mysterious`, `Warm & Welcoming`).
-- **Built-In Campus Rhyme Engine + Optional Live AI** — Recognizes 20+ classic campus archetypes (Library, Canteen, Clock Tower, Auditorium, Amphitheatre, Garden, Fountain, Sports Court, Lab, Hostel, Main Gate, Quad, Art Studio, Bookstore, Terrace, Clinic, Lecture Hall, etc.) and gracefully handles any custom campus location.
+- **Built-In Campus Rhyme Engine + Optional Live AI** — Recognizes 19 classic campus archetypes (Library, Canteen, Clock Tower, Auditorium, Amphitheatre, Garden, Fountain, Sports Court, Lab, Hostel, Main Gate, Quad, Art Studio, Bookstore, Terrace, Clinic, Lecture Hall, etc.) and gracefully handles any custom campus location.
 - **Player View vs. Organizer Key** — Toggle spoiler-free player clues and an organizer answer key complete with unique **check-in verification codes** (e.g., `LIB-402`).
 - **Inline Editing & Single-Stop Re-Rhyme** — Edit any verse directly, regenerate just one stop without changing the rest, expand bonus nudges for stuck teams, or read clues aloud using the Web Speech API.
 - **Interactive Envelope Play-Test Mode** — Preview each stop as a fresher: tap the wax seal to open an envelope, read the riddle, and guess the location.

@@ -289,7 +289,7 @@ export function generateSingleClue(
     rhymeScheme: options.scheme,
     archetypeLabel: archetype ? archetype.label : 'Custom Campus Spot',
     checkInCode: generateCheckInCode(location.name, stopNumber),
-    variantIndex,
+    variantIndex: variantOffset,
     isEdited: false,
     source: 'local',
   };
