@@ -1,0 +1,56 @@
+/* ==========================================================================
+   Printer-Ready Cut-Out Clue Cards Stylesheet
+   ========================================================================== */
+
+@media print {
+  @page {
+    size: A4 portrait;
+    margin: 12mm;
+  }
+
+  body {
+    background: #fff !important;
+    color: #111 !important;
+  }
+
+  body::before {
+    display: none !important;
+  }
+
+  .site-header,
+  .app-footer,
+  .main-container,
+  .toast,
+  .no-print {
+    display: none !important;
+  }
+
+  .modal-backdrop {
+    position: static !important;
+    background: transparent !important;
+    backdrop-filter: none !important;
+    padding: 0 !important;
+    display: block !important;
+  }
+
+  .modal-panel.is-wide {
+    max-width: 100% !important;
+    max-height: none !important;
+    overflow: visible !important;
+    border: none !important;
+    box-shadow: none !important;
+    padding: 0 !important;
+    background: transparent !important;
+  }
+
+  .print-cards-grid {
+    grid-template-columns: repeat(2, 1fr) !important;
+    gap: 10mm !important;
+  }
+
+  .print-clue-card {
+    border: 1.5px dashed #333 !important;
+    background: #fff !important;
+    min-height: 76mm !important;
+  }
+}
